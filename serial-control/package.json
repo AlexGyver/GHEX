@@ -1,0 +1,34 @@
+{
+    "name": "ghex-control",
+    "title": "GhexSerialControl",
+    "description": "GhexSerialControl",
+    "theme_color": "#478be6",
+    "background_color": "#1C2128",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "build_single": "webpack --config ./webpack.single.js",
+        "dev": "webpack serve --config ./webpack.dev.js"
+    },
+    "keywords": [],
+    "author": "AlexGyver",
+    "license": "ISC",
+    "devDependencies": {
+        "webpack": "^5.113.0",
+        "webpack-cli": "^7.3.1",
+        "webpack-dev-server": "^6.2.0",
+        "css-loader": "^7.1.5",
+        "html-webpack-plugin": "^5.6.8",
+        "copy-webpack-plugin": "^14.0.0",
+        "terser-webpack-plugin": "^5.6.1",
+        "mini-css-extract-plugin": "^2.10.2",
+        "css-minimizer-webpack-plugin": "^8.0.0",
+        "html-inline-css-webpack-plugin": "^1.11.2",
+        "html-inline-script-webpack-plugin": "^3.2.1",
+        "replace-hash-in-file-webpack-plugin": "^1.0.8"
+    },
+    "dependencies": {
+        "@alexgyver/serial": "^1.0.16",
+        "@alexgyver/ui": "^1.8.8"
+    }
+}
